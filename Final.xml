@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Test_package.Test_class"/>
+      <class name="Test_package.Essential_info_test"/>
+      <class name="Test_package.Job_preference_test"/>
+      <class name="Test_package.Personal_infotest"/>
+      <class name="Test_package.Education_detailsTest"/>
+      <class name="Test_package.Document_uploadTest"/>
+      <class name="Test_package.Terms_conditionsTest"/>
+      <class name="Test_package.Registration_completeTest"/>
+      
+      
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

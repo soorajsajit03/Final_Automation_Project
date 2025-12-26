@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="Test_package.Test_class">
+        <methods>
+          <include name="url_validate"/>
+          <include name="objectcreation"/>
+          <include name="career_page"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Test_class -->
+      <class name="Test_package.Job_preference_test">
+        <methods>
+          <include name="jobpreference"/>
+          <include name="objectcreation"/>
+          <include name="industries"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Job_preference_test -->
+      <class name="Test_package.Education_detailsTest">
+        <methods>
+          <include name="edu"/>
+          <include name="objectcreation"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Education_detailsTest -->
+      <class name="Test_package.Essential_info_test">
+        <methods>
+          <include name="essential"/>
+          <include name="objectcreation"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Essential_info_test -->
+      <class name="Test_package.After_submitTest">
+        <methods>
+          <include name="closee"/>
+          <include name="contacts"/>
+          <include name="objectcreation"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.After_submitTest -->
+      <class name="Test_package.Document_uploadTest">
+        <methods>
+          <include name="documentUploadTest"/>
+          <include name="objectcreation"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Document_uploadTest -->
+      <class name="Test_package.Terms_conditionsTest">
+        <methods>
+          <include name="objectcreation"/>
+          <include name="finals"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Terms_conditionsTest -->
+      <class name="Test_package.Personal_infotest">
+        <methods>
+          <include name="datadriven_personalinfo"/>
+          <include name="objectcreation"/>
+          <include name="otherpersonal"/>
+          <include name="site"/>
+        </methods>
+      </class> <!-- Test_package.Personal_infotest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

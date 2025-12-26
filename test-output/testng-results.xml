@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-21T19:58:09 IST" name="Suite" finished-at="2025-12-21T19:58:51 IST" duration-ms="41703">
+    <groups>
+    </groups>
+    <test started-at="2025-12-21T19:58:09 IST" name="Test" finished-at="2025-12-21T19:58:51 IST" duration-ms="41703">
+      <class name="Test_package.Registration_completeTest">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Registration_completeTest@2cd76f31]" started-at="2025-12-21T19:58:48 IST" name="objectcreation" finished-at="2025-12-21T19:58:48 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="final_proof()[pri:1, instance:Test_package.Registration_completeTest@2cd76f31]" started-at="2025-12-21T19:58:48 IST" name="final_proof" finished-at="2025-12-21T19:58:51 IST" duration-ms="2500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- final_proof -->
+      </class> <!-- Test_package.Registration_completeTest -->
+      <class name="Test_package.Test_class">
+        <test-method is-config="true" signature="site()[pri:0, instance:Test_package.Test_class@7c6908d7]" started-at="2025-12-21T19:58:09 IST" name="site" finished-at="2025-12-21T19:58:17 IST" duration-ms="7386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- site -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Test_class@7c6908d7]" started-at="2025-12-21T19:58:17 IST" name="objectcreation" finished-at="2025-12-21T19:58:17 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="career_page()[pri:1, instance:Test_package.Test_class@7c6908d7]" started-at="2025-12-21T19:58:17 IST" name="career_page" finished-at="2025-12-21T19:58:20 IST" duration-ms="3158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- career_page -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Test_class@7c6908d7]" started-at="2025-12-21T19:58:20 IST" name="objectcreation" finished-at="2025-12-21T19:58:20 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="url_validate()[pri:2, instance:Test_package.Test_class@7c6908d7]" started-at="2025-12-21T19:58:20 IST" name="url_validate" finished-at="2025-12-21T19:58:20 IST" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url_validate -->
+      </class> <!-- Test_package.Test_class -->
+      <class name="Test_package.Education_detailsTest">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Education_detailsTest@302552ec]" started-at="2025-12-21T19:58:45 IST" name="objectcreation" finished-at="2025-12-21T19:58:45 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="edu()[pri:1, instance:Test_package.Education_detailsTest@302552ec]" started-at="2025-12-21T19:58:45 IST" name="edu" finished-at="2025-12-21T19:58:47 IST" duration-ms="1505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- edu -->
+      </class> <!-- Test_package.Education_detailsTest -->
+      <class name="Test_package.Document_uploadTest">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Document_uploadTest@3d285d7e]" started-at="2025-12-21T19:58:47 IST" name="objectcreation" finished-at="2025-12-21T19:58:47 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="documentUploadTest()[pri:0, instance:Test_package.Document_uploadTest@3d285d7e]" started-at="2025-12-21T19:58:47 IST" name="documentUploadTest" finished-at="2025-12-21T19:58:47 IST" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- documentUploadTest -->
+      </class> <!-- Test_package.Document_uploadTest -->
+      <class name="Test_package.Personal_infotest">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Personal_infotest@26794848]" started-at="2025-12-21T19:58:40 IST" name="objectcreation" finished-at="2025-12-21T19:58:40 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="datadriven_personalinfo()[pri:1, instance:Test_package.Personal_infotest@26794848]" started-at="2025-12-21T19:58:40 IST" name="datadriven_personalinfo" finished-at="2025-12-21T19:58:43 IST" duration-ms="3322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- datadriven_personalinfo -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Personal_infotest@26794848]" started-at="2025-12-21T19:58:43 IST" name="objectcreation" finished-at="2025-12-21T19:58:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="otherpersonal()[pri:2, instance:Test_package.Personal_infotest@26794848]" started-at="2025-12-21T19:58:43 IST" name="otherpersonal" finished-at="2025-12-21T19:58:45 IST" duration-ms="1663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- otherpersonal -->
+      </class> <!-- Test_package.Personal_infotest -->
+      <class name="Test_package.Job_preference_test">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Job_preference_test@bcec361]" started-at="2025-12-21T19:58:23 IST" name="objectcreation" finished-at="2025-12-21T19:58:23 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="industries()[pri:1, instance:Test_package.Job_preference_test@bcec361]" started-at="2025-12-21T19:58:23 IST" name="industries" finished-at="2025-12-21T19:58:26 IST" duration-ms="2936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- industries -->
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Job_preference_test@bcec361]" started-at="2025-12-21T19:58:26 IST" name="objectcreation" finished-at="2025-12-21T19:58:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="jobpreference()[pri:2, instance:Test_package.Job_preference_test@bcec361]" started-at="2025-12-21T19:58:26 IST" name="jobpreference" finished-at="2025-12-21T19:58:40 IST" duration-ms="14257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- jobpreference -->
+      </class> <!-- Test_package.Job_preference_test -->
+      <class name="Test_package.Essential_info_test">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Essential_info_test@4e08711f]" started-at="2025-12-21T19:58:20 IST" name="objectcreation" finished-at="2025-12-21T19:58:20 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="essential()[pri:1, instance:Test_package.Essential_info_test@4e08711f]" started-at="2025-12-21T19:58:20 IST" name="essential" finished-at="2025-12-21T19:58:23 IST" duration-ms="2810" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- essential -->
+      </class> <!-- Test_package.Essential_info_test -->
+      <class name="Test_package.Terms_conditionsTest">
+        <test-method is-config="true" signature="objectcreation()[pri:0, instance:Test_package.Terms_conditionsTest@40005471]" started-at="2025-12-21T19:58:47 IST" name="objectcreation" finished-at="2025-12-21T19:58:47 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectcreation -->
+        <test-method signature="finals()[pri:1, instance:Test_package.Terms_conditionsTest@40005471]" started-at="2025-12-21T19:58:47 IST" name="finals" finished-at="2025-12-21T19:58:48 IST" duration-ms="1379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finals -->
+      </class> <!-- Test_package.Terms_conditionsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
